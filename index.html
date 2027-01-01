@@ -599,7 +599,7 @@
 
     <!-- Bottom Legal Bar -->
     <div class="msa-container msa-footer__bottom">
-      <p>&copy; 2026 My Story Abroad (MSA). All rights reserved. Vadodara, Gujarat.</p>
+      <p>&copy; <span id="msa-copyright-year">2026</span> My Story Abroad (MSA). All rights reserved. Vadodara, Gujarat.</p>
       <nav class="msa-footer__legal" aria-label="Legal links">
         <a href="#privacy" data-demo-modal="legal">Privacy Policy</a>
         <a href="#terms" data-demo-modal="legal">Terms &amp; Conditions</a>
@@ -630,6 +630,7 @@
         <button type="button" id="msa-proto-close" aria-label="Close dialog" style="border:1px solid rgba(10,31,77,0.15);background:#f8fafc;border-radius:8px;width:36px;height:36px;cursor:pointer;font-weight:700;color:#0A1F4D;">×</button>
       </div>
       <h3 id="msa-proto-title" style="font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-size:1.3rem;color:#0A1F4D;margin:0 0 0.5rem;">Registration &amp; Booking Placeholder</h3>
+      <p id="msa-proto-context" style="margin:0 0 0.75rem;font-size:0.85rem;color:#526075;">Demo Mode: Action triggered from <code id="msa-proto-trigger">default</code>.</p>
       <p id="msa-proto-body" style="margin:0 0 1.25rem;line-height:1.6;">
         This standalone frontend prototype has no live backend connected. In production (<code>event.php</code>), this action opens the MSA booking/registration endpoint.
       </p>
