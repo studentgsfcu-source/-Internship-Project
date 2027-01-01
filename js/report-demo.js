@@ -15,3 +15,35 @@
     triggerLabel.textContent = trigger.getAttribute("data-demo-modal") || "cta";
   });
 })();
+
+
+(() => {
+  const copyBtn = document.getElementById("msa-copy-link");
+  if (!copyBtn) return;
+
+  copyBtn.addEventListener("click", async () => {
+    const url = window.location.href;
+    const originalText = copyBtn.textContent;
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        await navigator.clipboard.writeText(url);
+      } else {
+        const helper = document.createElement("textarea");
+        helper.value = url;
+        helper.setAttribute("readonly", "");
+        helper.style.position = "fixed";
+        helper.style.opacity = "0";
+        document.body.appendChild(helper);
+        helper.select();
+        document.execCommand("copy");
+        helper.remove();
+      }
+      copyBtn.textContent = "Copied!";
+    } catch (_) {
+      copyBtn.textContent = "Copy failed";
+    }
+    window.setTimeout(() => {
+      copyBtn.textContent = originalText;
+    }, 1800);
+  });
+})();
