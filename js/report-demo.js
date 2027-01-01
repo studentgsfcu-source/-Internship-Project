@@ -47,3 +47,29 @@
     }, 1800);
   });
 })();
+
+(() => {
+  const form = document.getElementById("msa-demo-inquiry-form");
+  const statusEl = document.getElementById("msa-inq-status");
+  const triggerEl = document.getElementById("msa-proto-trigger");
+  if (!form || !statusEl) return;
+
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const name = (form.elements.name?.value || "").trim();
+    const email = (form.elements.email?.value || "").trim();
+    const destination = form.elements.destination?.value || "Global";
+    const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+
+    if (!name || !emailValid) {
+      statusEl.style.color = "#B80016";
+      statusEl.textContent = "Please enter your name and a valid email address.";
+      return;
+    }
+
+    const context = triggerEl ? triggerEl.textContent : "appointment";
+    statusEl.style.color = "#0A1F4D";
+    statusEl.textContent = `Demo recorded for ${name} (${context}, ${destination}). No backend data was stored.`;
+    form.reset();
+  });
+})();
