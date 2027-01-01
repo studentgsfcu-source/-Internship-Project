@@ -421,3 +421,34 @@
     }
   }
 }
+
+.msa-events .msa-detail-dialog {
+  border: none;
+  border-radius: 18px;
+  padding: 0;
+  max-width: 560px;
+  width: 92%;
+  box-shadow: 0 24px 60px rgba(6, 26, 68, 0.35);
+}
+
+.msa-events .msa-detail-dialog__body {
+  padding: 1.5rem 1.75rem;
+  color: #334155;
+}
+
+.msa-events .msa-detail-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.75rem 0 1rem;
+  font-size: 0.85rem;
+  color: #0A1F4D;
+}
+
+.msa-events .msa-detail-chip {
+  background: #FFF9F2;
+  border: 1px solid rgba(10, 31, 77, 0.14);
+  border-radius: 999px;
+  padding: 0.25rem 0.65rem;
+  font-weight: 600;
+}
