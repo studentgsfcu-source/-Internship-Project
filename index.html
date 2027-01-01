@@ -627,6 +627,24 @@
 
   <!-- Prototype Info Dialog (non-blocking demo notice for placeholder CTAs) -->
   <dialog id="msa-proto-dialog" style="border:none;border-radius:18px;padding:0;max-width:460px;width:92%;box-shadow:0 24px 60px rgba(6,26,68,0.35);">
+
+    <dialog id="msa-event-detail-dialog" class="msa-detail-dialog" aria-labelledby="msa-detail-title">
+  <div class="msa-detail-dialog__body">
+    <div style="display:flex;justify-content:space-between;align-items:start;gap:1rem;">
+      <div>
+        <span id="msa-detail-type" style="font-size:0.75rem;font-weight:800;letter-spacing:0.12em;text-transform:uppercase;color:#D0021B;">Event Details</span>
+        <h3 id="msa-detail-title" style="margin:0.25rem 0 0;color:#0A1F4D;font-size:1.35rem;"></h3>
+      </div>
+      <button type="button" id="msa-detail-close" aria-label="Close event details" style="border:1px solid rgba(10,31,77,0.15);background:#f8fafc;border-radius:8px;width:36px;height:36px;cursor:pointer;font-weight:700;">×</button>
+    </div>
+    <div id="msa-detail-meta" class="msa-detail-meta"></div>
+    <p id="msa-detail-desc" style="margin:0 0 1rem;line-height:1.6;"></p>
+    <p id="msa-detail-speakers" style="margin:0 0 1.25rem;font-size:0.9rem;color:#526075;"></p>
+    <a id="msa-detail-cta" href="#book-appointment" data-demo-modal="event-detail" style="display:inline-flex;padding:0.65rem 1rem;border-radius:10px;background:#D0021B;color:#fff;font-weight:700;text-decoration:none;">Proceed to Inquiry</a>
+  </div>
+</dialog>
+
+    
     <form id="msa-demo-inquiry-form" novalidate style="display:grid;gap:0.65rem;margin-bottom:1rem;">
   <input
     type="text"
