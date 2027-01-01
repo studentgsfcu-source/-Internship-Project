@@ -1,0 +1,219 @@
+[
+  {
+    "id": "evt-2026-12-15-discovery",
+    "slug": "study-abroad-discovery-session",
+    "title": "Study Abroad Discovery Session",
+    "type": "In-Person Seminar",
+    "format": "in-person",
+    "category": "seminar",
+    "startDateTime": "2026-12-15T11:00:00+05:30",
+    "endDateTime": "2026-12-15T13:30:00+05:30",
+    "timezone": "Asia/Kolkata",
+    "description": "Comprehensive overview of 2027 intakes across USA, UK, Canada, and Germany. Covers profile evaluation, SOP expectations, and budgeting.",
+    "location": {
+      "name": "MSA Centre, Urban 2, Bhayli, Vadodara",
+      "mapUrl": "#contact",
+      "onlineLink": null
+    },
+    "capacityNote": "Free Entry (Seats Limited to 35)",
+    "countries": ["USA", "UK", "Canada", "Germany"],
+    "speakers": ["MSA Senior Counsellor"],
+    "tags": ["intake 2027", "SOP", "budgeting", "profile evaluation"],
+    "image": {
+      "src": "assets/img/events/discovery.jpg",
+      "alt": "Indian students attending a study abroad discovery seminar in a modern auditorium"
+    },
+    "cta": {
+      "label": "Register Free Seat",
+      "url": "#book-appointment",
+      "external": false
+    },
+    "isDemo": true
+  },
+  {
+    "id": "evt-2026-12-19-ielts-masterclass",
+    "slug": "ielts-pte-band-8-strategy-masterclass",
+    "title": "IELTS & PTE Band 8+ Strategy Masterclass",
+    "type": "Live Webinar",
+    "format": "online",
+    "category": "webinar",
+    "startDateTime": "2026-12-19T17:00:00+05:30",
+    "endDateTime": "2026-12-19T18:30:00+05:30",
+    "timezone": "Asia/Kolkata",
+    "description": "Actionable speaking, writing, and time-management frameworks to help 2027 applicants hit university English proficiency cutoffs on the first attempt.",
+    "location": {
+      "name": "Online Live Session (Interactive Q&A)",
+      "mapUrl": null,
+      "onlineLink": "#register-webinar"
+    },
+    "capacityNote": "Free Registration (Includes Practice Checklist)",
+    "countries": ["UK", "Canada", "Australia", "Ireland"],
+    "speakers": ["MSA Test-Prep Faculty"],
+    "tags": ["IELTS", "PTE", "test prep", "writing task 2"],
+    "image": {
+      "src": "assets/img/events/ielts-masterclass.jpg",
+      "alt": "Student preparing study notes for an IELTS and PTE masterclass"
+    },
+    "cta": {
+      "label": "Reserve Webinar Seat",
+      "url": "#book-appointment",
+      "external": false
+    },
+    "isDemo": true
+  },
+  {
+    "id": "evt-2026-12-22-scholarships-webinar",
+    "slug": "global-scholarships-financial-aid-webinar",
+    "title": "Global Scholarships & Financial Aid Webinar",
+    "type": "Live Webinar",
+    "format": "online",
+    "category": "webinar",
+    "startDateTime": "2026-12-22T18:00:00+05:30",
+    "endDateTime": "2026-12-22T19:30:00+05:30",
+    "timezone": "Asia/Kolkata",
+    "description": "Explore merit-based university tuition waivers, external fellowships, and transparent education loan planning for upcoming international intakes.",
+    "location": {
+      "name": "Online via Zoom (Link sent on registration)",
+      "mapUrl": null,
+      "onlineLink": "#register-webinar"
+    },
+    "capacityNote": "Open to UG & PG Applicants (Placeholder Schedule)",
+    "countries": ["USA", "UK", "Germany", "France", "Japan"],
+    "speakers": ["MSA Financial Aid Advisor"],
+    "tags": ["scholarships", "financial aid", "tuition waiver", "education loan"],
+    "image": {
+      "src": "assets/img/events/scholarships-webinar.jpg",
+      "alt": "Student attending a live online scholarship webinar on a laptop"
+    },
+    "cta": {
+      "label": "Register for Webinar",
+      "url": "#book-appointment",
+      "external": false
+    },
+    "isDemo": true
+  },
+  {
+    "id": "evt-2027-01-05-uk-ireland-australia",
+    "slug": "uk-ireland-australia-2027-admissions-clinic",
+    "title": "UK, Ireland & Australia 2027 Admissions Clinic",
+    "type": "Live Webinar",
+    "format": "online",
+    "category": "webinar",
+    "startDateTime": "2027-01-05T18:30:00+05:30",
+    "endDateTime": "2027-01-05T20:00:00+05:30",
+    "timezone": "Asia/Kolkata",
+    "description": "Walk through university shortlisting, conditional vs. unconditional offers, CAS timelines, and post-study work visa pathways.",
+    "location": {
+      "name": "Online Live Clinic (IST Evening)",
+      "mapUrl": null,
+      "onlineLink": "#register-webinar"
+    },
+    "capacityNote": "Free Online Entry (1-on-1 Q&A Included)",
+    "countries": ["UK", "Ireland", "Australia"],
+    "speakers": ["MSA Admissions Counsellor"],
+    "tags": ["UK", "Ireland", "Australia", "CAS", "shortlisting"],
+    "image": {
+      "src": "assets/img/events/uk-ireland-admissions.jpg",
+      "alt": "Students walking across a sunlit UK-style collegiate university campus"
+    },
+    "cta": {
+      "label": "Join Admissions Clinic",
+      "url": "#book-appointment",
+      "external": false
+    },
+    "isDemo": true
+  },
+  {
+    "id": "evt-2027-01-10-university-fair",
+    "slug": "meet-global-university-representatives",
+    "title": "Meet Global University Representatives",
+    "type": "University Fair",
+    "format": "in-person",
+    "category": "fair",
+    "startDateTime": "2027-01-10T10:30:00+05:30",
+    "endDateTime": "2027-01-10T16:00:00+05:30",
+    "timezone": "Asia/Kolkata",
+    "description": "On-spot profile assessments, application fee guidance, and direct admissions conversations for Fall 2027 & Spring 2028 intakes.",
+    "location": {
+      "name": "Grand Ballroom, Vadodara, Gujarat",
+      "mapUrl": "#contact",
+      "onlineLink": null
+    },
+    "capacityNote": "Bring Academic Transcripts",
+    "countries": ["UK", "Canada", "USA", "Australia", "Germany"],
+    "speakers": ["MSA Counselling Desk & Visiting Delegates"],
+    "tags": ["university fair", "spot assessment", "Vadodara", "admissions"],
+    "image": {
+      "src": "assets/img/events/university-fair.jpg",
+      "alt": "Students meeting international university representatives at an education fair in Vadodara"
+    },
+    "cta": {
+      "label": "Book Spot Assessment",
+      "url": "#book-appointment",
+      "external": false
+    },
+    "isDemo": true
+  },
+  {
+    "id": "evt-2027-01-17-germany-canada-stem",
+    "slug": "germany-canada-stem-pathways-workshop",
+    "title": "Germany & Canada STEM Pathways Workshop",
+    "type": "In-Person Workshop",
+    "format": "in-person",
+    "category": "workshop",
+    "startDateTime": "2027-01-17T11:00:00+05:30",
+    "endDateTime": "2027-01-17T13:00:00+05:30",
+    "timezone": "Asia/Kolkata",
+    "description": "Deep dive into public tuition-free engineering tracks in Germany (APS & blocked accounts) and co-op STEM degrees in Canada.",
+    "location": {
+      "name": "MSA Centre, Urban 2, Bhayli, Vadodara",
+      "mapUrl": "#contact",
+      "onlineLink": null
+    },
+    "capacityNote": "Free Entry (Limited to 30 Seats)",
+    "countries": ["Germany", "Canada", "Switzerland"],
+    "speakers": ["MSA European & North America Desk"],
+    "tags": ["Germany", "Canada", "STEM", "APS", "co-op"],
+    "image": {
+      "src": "assets/img/events/germany-canada-stem.jpg",
+      "alt": "University students on a modern STEM campus lawn"
+    },
+    "cta": {
+      "label": "Reserve Workshop Seat",
+      "url": "#book-appointment",
+      "external": false
+    },
+    "isDemo": true
+  },
+  {
+    "id": "evt-2027-01-24-visa-predeparture",
+    "slug": "spring-2027-visa-predeparture-briefing",
+    "title": "Visa Filing & Pre-Departure Briefing",
+    "type": "In-Person Seminar",
+    "format": "in-person",
+    "category": "seminar",
+    "startDateTime": "2027-01-24T11:30:00+05:30",
+    "endDateTime": "2027-01-24T13:30:00+05:30",
+    "timezone": "Asia/Kolkata",
+    "description": "Step-by-step visa documentation checklist, financial affidavit standards, student accommodation tips, and forex & travel readiness.",
+    "location": {
+      "name": "MSA Centre, Urban 2, Bhayli, Vadodara",
+      "mapUrl": "#contact",
+      "onlineLink": null
+    },
+    "capacityNote": "Open to Offer Holders & Parents",
+    "countries": ["USA", "UK", "Canada", "Australia", "France"],
+    "speakers": ["MSA Visa & Travel Guidance Team"],
+    "tags": ["visa", "pre-departure", "accommodation", "travel"],
+    "image": {
+      "src": "assets/img/events/visa-predeparture.jpg",
+      "alt": "International flight departing at dusk symbolizing study abroad pre-departure"
+    },
+    "cta": {
+      "label": "Book Briefing Slot",
+      "url": "#book-appointment",
+      "external": false
+    },
+    "isDemo": true
+  }
+]
