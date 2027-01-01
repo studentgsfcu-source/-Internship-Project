@@ -215,5 +215,36 @@
       "external": false
     },
     "isDemo": true
-  }
+  },
+  {
+  "id": "demo-showcase-2027",
+  "slug": "internship-demo-day-2027",
+  "title": "Study Abroad & Scholarship Demo Day",
+  "type": "Live Webinar",
+  "format": "online",
+  "category": "webinar",
+  "startDateTime": "2027-02-15T18:00:00+05:30",
+  "endDateTime": "2027-02-15T19:30:00+05:30",
+  "timezone": "Asia/Kolkata",
+  "description": "Demo session added during 1-month internship to showcase data-driven event rendering.",
+  "location": {
+    "name": "Online via Zoom",
+    "mapUrl": null,
+    "onlineLink": null
+  },
+  "capacityNote": "Open for all students",
+  "countries": ["UK", "Canada", "Germany"],
+  "speakers": ["MSA Counseling Team"],
+  "tags": ["Demo", "Scholarships", "Webinar"],
+  "image": {
+    "src": "assets/img/events/scholarships-webinar.jpg",
+    "alt": "Student attending an online scholarship webinar on a laptop"
+  },
+  "cta": {
+    "label": "Register Now",
+    "url": "#book-appointment",
+    "external": false
+  },
+  "isDemo": true
+}
 ]
