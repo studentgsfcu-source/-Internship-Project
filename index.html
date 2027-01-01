@@ -627,6 +627,41 @@
 
   <!-- Prototype Info Dialog (non-blocking demo notice for placeholder CTAs) -->
   <dialog id="msa-proto-dialog" style="border:none;border-radius:18px;padding:0;max-width:460px;width:92%;box-shadow:0 24px 60px rgba(6,26,68,0.35);">
+    <form id="msa-demo-inquiry-form" novalidate style="display:grid;gap:0.65rem;margin-bottom:1rem;">
+  <input
+    type="text"
+    id="msa-inq-name"
+    name="name"
+    placeholder="Full Name *"
+    required
+    style="padding:0.6rem 0.75rem;border:1px solid rgba(10,31,77,0.2);border-radius:8px;font-family:inherit;"
+  />
+  <input
+    type="email"
+    id="msa-inq-email"
+    name="email"
+    placeholder="Email Address *"
+    required
+    style="padding:0.6rem 0.75rem;border:1px solid rgba(10,31,77,0.2);border-radius:8px;font-family:inherit;"
+  />
+  <select
+    id="msa-inq-dest"
+    name="destination"
+    style="padding:0.6rem 0.75rem;border:1px solid rgba(10,31,77,0.2);border-radius:8px;font-family:inherit;"
+  >
+    <option value="UK">United Kingdom</option>
+    <option value="Canada">Canada</option>
+    <option value="Germany">Germany</option>
+    <option value="USA">United States</option>
+  </select>
+  <button
+    type="submit"
+    style="padding:0.65rem 1rem;border:none;border-radius:10px;background:#0A1F4D;color:#fff;font-weight:700;cursor:pointer;"
+  >
+    Preview Submission (Demo)
+  </button>
+  <p id="msa-inq-status" role="status" aria-live="polite" style="margin:0;font-size:0.875rem;color:#0A1F4D;"></p>
+</form>
     <div style="padding:1.5rem 1.75rem;font-family:'DM Sans',system-ui,sans-serif;color:#334155;">
       <div style="display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:0.75rem;">
         <span style="font-size:0.75rem;font-weight:800;letter-spacing:0.12em;text-transform:uppercase;color:#D0021B;">Prototype Preview</span>
