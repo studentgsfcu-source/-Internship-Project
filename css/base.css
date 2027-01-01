@@ -136,6 +136,14 @@
   .msa-events mark.msa-highlight {
     background-color: rgba(255, 194, 26, 0.35);
     color: var(--msa-navy-900);
+
+     @media print {
+  .msa-events .msa-whatsapp,
+  .msa-events .msa-hero-controls,
+  .msa-events .msa-demo-footnote {
+    display: none !important;
+  }
+}
     padding: 0 2px;
     border-radius: 3px;
     font-weight: 600;
